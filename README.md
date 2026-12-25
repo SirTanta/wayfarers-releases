@@ -1,121 +1,129 @@
 # Wayfarers
 
-**Coming soon. Nothing is released yet, and there is no download.**
+**Meet the other adventurers of your world, and ask them along.**
 
-Wayfarers is an unofficial add-on for [XI Forever Offline](https://github.com/SirTanta/gambits-revamped-releases#readme) that turns the bot players of your server into **Player NPCs**: characters that look for parties, join yours, follow your orders and act like other adventurers, instead of standing around waiting for you. It takes your Squad mates from one squad to full parties and alliances.
+For XI Forever Offline **v0.5.0** and **v0.5.7** (TantaSuite 0.1.8 was tried there in the game only briefly).
 
-It is made by one person, it is not part of XI Forever, and it is a test project. This page says plainly what is built, what is only a design, and what still has to be tested in the game.
+**v0.5.7: do not update past it yet. v0.5.8 is not supported.**
 
-[All releases](https://github.com/SirTanta/wayfarers-releases/releases) (none yet) | Sister project: [Gambits Revamped](https://github.com/SirTanta/gambits-revamped-releases) (released) | [Progress reports](#progress-reports)
+A free, unofficial add-on of TantaSuite. Version 0.1.8, an alpha.
 
-## Contents
+> **This is an alpha and a preview.** An alliance with PNPCs has not been played in the game yet.
+>
+> **What ran where.** XI Forever v0.5.0: on a test server, with PNPCs and an alliance of 18, without the game's window. v0.5.7: the files were compared, the offline tests ran with them, and the server was started with TantaSuite in it. I have tried TantaSuite 0.1.8 in the game only briefly, on v0.5.7. I have only opened an earlier test build in my own game.
 
-- [What it is about](#what-it-is-about)
-- [Screens (design mockups)](#screens-design-mockups)
-- [Features, and where each one stands](#features-and-where-each-one-stands)
-- [What has to be tested in the game](#what-has-to-be-tested-in-the-game)
-- [How releases will work](#how-releases-will-work)
-- [Progress reports](#progress-reports)
-- [Support the project](#support-the-project)
+![The Party Finder with the nearest level first](docs/media/wayfarers-finder.gif)
 
-## What it is about
+*A drawing with made-up names, not a picture from the game.*
 
-On a stock server the bot players mostly wander and wait. Wayfarers gives them a life that fits a real server:
+## What it is
 
-- You can **find a party** from a list, the way the FFXIV Party Finder works: filter by level, job and role, invite a Player NPC, or ask one for help.
-- Player NPCs **form parties on their own** and join yours, and they can leave when their session ends. You get a warning first, and a replacement joins only after you accept.
-- You can **run a whole party or alliance** from one place: follow, stay, attack my target, stop, and go to a waymark.
-- Player NPCs **behave like players**: they gear for their job and level by classic FFXI logic, know how to fight a mob or a zone, and keep a plausible day.
-- It is **its own add-on**. Nothing in it needs Gambits Revamped, and nothing runs until you turn it on. Turned off, the bots go back to stock behaviour at once.
+Your world has PNPCs: player-like characters with lives of their own, made by the XI Forever team. Wayfarers is one tab in the TantaSuite window that helps you find them, ask them along and give them orders. They can say no, and they tell you why. When you part, they go back to what they were doing.
 
-## Screens (design mockups)
+## Where it comes from
 
-These are **design mockups made with sample data**, not screenshots of the game. They show what each screen is meant to look like. Names, jobs, zones and times in them are made up. Each one is tagged **built** (the code exists) or **design** (not built yet). None of it has been seen in the game yet.
+The player NPCs, with their lives, their parties and their talk, are the work of the **XI Forever Offline** team. Wayfarers is only a door to them: a party finder, asking them along, and filling an alliance. Without that team there would be nobody to meet.
 
-| Main window | Party Finder |
-|---|---|
-| ![Main window: the You pill, the portrait strip, the sections and the roster](docs/img/mockup-main-window.webp) | ![Party Finder: Familiar Faces pinned, near your level, Invite and Ask](docs/img/mockup-party-finder.webp) |
+Parts of its code come from theirs, and I changed them: from XI Forever Offline's alliance, invitation and camp code, from its party orders, and from the way its own windows talk to the server. The way settings are written to a file comes from **GambitsV2** by **[wildcabbagepatch](https://github.com/wildcabbagepatch)**. XI Forever's server stands on **[Phoenix](https://github.com/phoenixffxi/Phoenix)**, and Phoenix on **[LandSandBoat](https://github.com/LandSandBoat/server)**. **Ashita**, by atom0s and the Ashita team, runs the add-ons. The code I took is GPL-3.0, and so is Wayfarers. Thank you to all of them.
 
-| Your listing (Recruitment Criteria) | Forming Parties |
-|---|---|
-| ![Your listing: activity, roles, level range and Level Sync](docs/img/mockup-recruitment-criteria.webp) | ![Self-forming groups with role chips, forming, ready and full](docs/img/mockup-forming-parties.webp) |
+The tab, the search, the gathering and the changes are mine, and so are the faults in them. The XI Forever team did not make Wayfarers and does not support it: please bring problems with it to me, not to them. Files and what was changed: [LICENSE-AND-CREDITS.md](LICENSE-AND-CREDITS.md).
 
-| Adventurer Plate | Alliance Ask |
-|---|---|
-| ![Adventurer Plate: activities, usual hours, gear, stars per skill, fame](docs/img/mockup-adventurer-plate.webp) | ![Alliance Ask: All, Party 1, 2 or 3, or a role; Follow, Stay, Attack my target, Stop, Release, Go to mark](docs/img/mockup-alliance-ask.webp) |
+It is part of [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases).
 
-| Waymarks | Replacement handoff |
-|---|---|
-| ![Waymarks window and the marks drawn in the world](docs/img/mockup-waymarks.webp) | ![A toast offering a replacement, with Accept and Decline](docs/img/mockup-handoff.webp) |
+## Why
 
-| Floating button |
-|---|
-| ![The floating Wayfarers button and its right-click menu](docs/img/mockup-floating-button.webp) |
+I play XI Forever Offline myself and just wanted to do my own thing and have the freedom and flexibility to do it: meet the other adventurers of my world, ask them along, and fill a party or an alliance with them.
 
-## Features, and where each one stands
+## What it does
 
-**Built** means the code is written, sits on an open branch, and has been run only on a fake game host and fake server in tests. It is **not merged, and not played in the game.** **Design** means a plan with no code yet. Nothing here is released.
+- **Party:** who is in your party and near you, with orders: Follow, Stay, Attack, Stop attack.
+- **Party Finder:** PNPCs of the whole world by job, role, level, area or name, the nearest level first.
+- **Alliance:** ask a whole PNPC party in, or say what you want an alliance for, see who would be asked, and fill it up to 18.
+- **Everywhere:** everybody who is online, their parties, and the parties that are forming.
+- **Forming Parties:** say which roles you need, and PNPCs who fit join you by themselves.
+- **Join a Party:** go to a PNPC party at its camp and ask to join it.
+- **Waymarks and Orders:** eight places for your PNPCs, 30 slots to keep them, and small windows for while you fight.
+- **Target rules:** what the PNPCs with you fight, what they leave alone, and who pulls. Off at first.
+- **The page of one PNPC:** how it fights, what it wears, its skills, and who you want to remember.
 
-| Area | What it does | Where it stands |
-|---|---|---|
-| **Main window** | One window with a portrait strip, a section list and a roster of the Player NPCs near you. A floating Wayfarers button. | Built |
-| **Order layer** | One command line behind every button: who (all, party 1 to 3, a role or a name) and what (follow, stay, attack, stop, release, go to a mark). Only Player NPCs move, never a human and never a Squad mate. Newest direct order wins. | Built |
-| **Waymarks** | Eight marks (A B C D and 1 to 4) in FFXIV colours, a window with presets per zone, marks drawn in the world only you see, and Player NPCs that hold a mark and fight from it. | Built |
-| **Party Finder** | A list near your level (default plus or minus 5), closest first, with filters, search, Invite and Ask. | Built |
-| **Your listing** | Recruitment Criteria: activity, roles, level range, Level Sync, with a preview. | Built |
-| **Forming Parties** | A board of groups that form on their own, with role chips, "why" and Join. A planner that forms parties for hunting, from level 1 to 99. | Built |
-| **Camping parties** | Parties camping a spot now, and stand-in camps that leave notorious monsters alone. | Built |
-| **Alliance Ask** | Orders for a whole alliance, by party or by role. | Built (the Ask window and orders) |
-| **Level Sync** | Consent and session length for synced parties, with a 30 level drop, a 50 percent accept and a 4 hour cap. | Built |
-| **Party handoffs** | A Player NPC can leave when her session ends, with a warning, and a replacement joins only after you accept. | Built |
-| **Familiar Faces and bonds** | Players you party with often are pinned with their real availability. | Built |
-| **Adventurer Plate** | A card per Player NPC: job and level, what she is doing against where she is usually found, worn gear, stars per skill, fame. | Built |
-| **Progression** | Skill, rust (skills fade when unused), stars and fame. | Built |
-| **Target rules** | Who may pull, who may engage, for party fights. | Built |
-| **World clock and day plans** | Player NPCs follow Vana'diel time and keep a plausible day. | Built |
-| **Merit parties and endgame planning** | Merit parties and BCNM and KSNM planning, behind a switch that is off by default. | Built |
-| **Gear by classic FFXI logic** | Player NPCs gear for their job and level automatically, with no menus. | Design |
-| **Mob and zone knowledge** | Know what to do against a mob or in a zone, from community knowledge such as mobs you cannot stand behind. | Design |
-| **City life** | Some Player NPCs go about their business in town, with a cap per activity so the server stays light. | Idea |
-| **Fixes owed to the bots** | Player NPCs in starter gear at the wrong levels, and scripted say chat that reads as dumb. | Planned |
+New here? Start with [Your first time](https://github.com/SirTanta/wayfarers-releases/wiki/First-time). Every window and button is explained in the [wiki](https://github.com/SirTanta/wayfarers-releases/wiki).
 
-The Party Finder and Waymarks are designed after the FFXIV versions of those windows, with our own look.
+## What you need
 
-## What has to be tested in the game
+- XI Forever Offline v0.5.0 or v0.5.7, the game and the server of the same version, on Windows. Do not update XI Forever past v0.5.7 yet: v0.5.8 is not supported, and the setup does not install on another version.
+- [TantaSuite 0.1.8](https://github.com/SirTanta/tantasuite-releases/releases). Wayfarers is a tab in its window and does not run without it.
 
-Nothing here has been played in the game yet. A first test build has to answer these, in this order:
+## Install
 
-1. **Install and undo.** It installs without touching XI Forever's own files by hand, and Restore puts everything back byte for byte.
-2. **Off means off.** Installed but not turned on, it sends nothing and touches no bot. Turned off, every bot is back to stock at once.
-3. **Roster and Party Finder.** The list matches the bots actually near you. Invite and Ask do what they say.
-4. **Orders.** Follow, Stay, Attack my target and Stop work for one Player NPC, for a party, and for a whole alliance.
-5. **Waymarks.** A mark places where you stand or on your target, shows in the world, and a party holds and fights from it.
-6. **Parties and handoffs.** Parties form, join and leave as designed, and a replacement arrives only after you accept.
-7. **Level Sync and progression.** Sessions end when they should, and skills, rust and fame change as designed.
-8. **Load.** The server stays smooth with many Player NPCs out at once. This is the biggest open question.
-9. **With the rest of the game.** It works with XI Forever v0.4.30, with Alliances, and alongside Gambits Revamped without clashing over the same files.
+Download **TantaSuite-0.1.8.zip** from the [release page of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases). There is no separate file for Wayfarers here.
 
-## How releases will work
+1. Close the game. Press **STOP** in the launcher and close the launcher.
+2. Unpack the whole TantaSuite ZIP. Inside your XI Forever Offline folder is easiest. Any other place works too.
+3. Start **TantaSuite Setup.bat**. Switch **Wayfarers** to **ON** and press **Install selected**.
+4. In the launcher open **OPTIONS**, **Addons** and check that **TantaSuite_Core** and **TantaSuite_Wayfarers** are ticked. Press **Refresh** if the launcher was open.
+5. Start the game. Press the small **TantaSuite** button, or type `/suite`.
 
-The first Wayfarers release will be a **test build**, published the way Gambits Revamped is: a full installer and a patch where it makes sense, a published SHA-256 for every file, a Restore that puts your files back, and release notes that say plainly what was played in the game and what was only tested. It will only name the XI Forever versions it has been checked against, and it will refuse other versions rather than guess.
+Keep the unpacked folder. The Rollback button is in its setup.
 
-A first-install package, the manuals and a wiki will appear here when there is something to download.
+If you have the separate, older Wayfarers, run its own Uninstall first and restart the game server. Use one of the two, not both.
 
-## Progress reports
+## Take it back
 
-Newest first. I will add an entry each time something real changes.
+- **In the game:** open **+ Add-ons** and press **Unload**, or type `/suite safe` for every add-on at once. Your orders, waymarks and target rules are taken back, and the PNPC parties in your alliance go their own way. PNPCs in your own party stay in it.
+- **The last change of the setup:** start the setup, open **More actions** and choose **Rollback**.
+- **All changes of the setup:** press **Back to how it was before TantaSuite**.
+- **When the setup refuses one of these:** that can happen after an update of XI Forever, or when a saved copy is damaged. **Remove everything** takes TantaSuite out then. More: [Rollback and remove](https://github.com/SirTanta/tantasuite-releases/wiki/Rollback-and-remove).
 
-### 2026-12-17: the design is built, the release path is not
+## Known limits
 
-- **Code written:** the order layer, waymarks, the Party Finder and its listing, forming and camping parties, Level Sync, handoffs, Familiar Faces, the Adventurer Plate, progression, target rules, the world clock and the endgame planner. All of it is on open branches and tested on a fake game only.
-- **Not done:** none of it is merged, none of it has been installed in a current game, and no installer or restore for it has been built.
-- **Next:** merge the branches in order, build the installer and the restore with the same checks Gambits Revamped uses, check it against XI Forever v0.4.30, then the first test in the game.
-- **No date yet.** The first build will be called a test build and will list what has and has not been played.
+- After you unload Wayfarers, a part of it can keep running for about two minutes.
+- Most PNPCs join only within 10 levels of yours. XI Forever starts its PNPCs at level 1 and they level up as they play, so at a high level there may be nobody near you.
+- Beyond 12 PNPCs some may stand still: XI Forever has no place for more to follow you while its own alliance switch is off.
+- PNPCs cannot stay with you in Dynamis. XI Forever sends out everybody without an hourglass of the run.
+- Marks shown in the game world may stand in the wrong place. This was never checked in the game.
+- A PNPC that has just left another party can be refused by the game. The last line then says that one could not join.
+- PNPC parties wait until the treasure pool is empty before they leave your alliance.
+- Trusts cannot be in an alliance, and on v0.5.0 Classic mates cannot either. Send them home first. New mates are fine.
+- On v0.5.7 a resting percentage you set in XI Forever goes before **When it rests** on the page of a PNPC.
+- On v0.5.0 the pet of a PNPC fights on after **Stop attack**, also with XI Forever's own "stop". On v0.5.7 it comes back.
+- Nobody has tried yet how it goes when you log out and in again with PNPCs in your party. On v0.5.7 XI Forever brings those of your own party back by itself.
+- There is no Invite or Dismiss button. See [how PNPCs join you](https://github.com/SirTanta/wayfarers-releases/wiki/How-PNPCs-join-you).
 
-## Support the project
+## Report a problem
 
-Wayfarers is free and unofficial, and it is a lot of work by one person. If it makes your game better and you want to say thanks, you can send a tip. It's never required.
+Found a problem? Open an issue: https://github.com/SirTanta/tantasuite-releases/issues
 
-It also helps with my hot chocolate habit, which my wife keeps tempering. Tips help the cause.
+Say that it is about Wayfarers, which version of TantaSuite you have, what you did and what happened. If there is one, add the file `Ashita\config\addons\TantaSuite\errors.log`. Look through it first: it can have names of characters in it. Never post a key or a password.
 
-[Send a tip](https://www.paypal.com/biz/profile/JTanta)
+## How each release is checked
+
+1. Offline tests.
+2. Planted faults that the tests must catch.
+3. Install, update and rollback rehearsals.
+4. A full server test on a test world.
+5. Side-by-side tests with all add-ons together.
+6. An independent review.
+7. Then play testing in the game.
+
+What this version has really passed is on the page [Verification](https://github.com/SirTanta/tantasuite-releases/wiki/Verification) of the TantaSuite wiki.
+
+## Part of TantaSuite
+
+Wayfarers is one add-on of TantaSuite, a box of add-ons for XI Forever Offline. You choose which ones you want.
+
+- [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases)
+- [The TantaSuite wiki](https://github.com/SirTanta/tantasuite-releases/wiki)
+
+## One person
+
+My goal is fewer, more careful updates that don't break your game, so you rarely need Rollback. It's there if you do.
+
+TantaSuite is a one-person project. That's why updates come only on the 1st and 15th of each month. A fix for a crash may come in between.
+
+## Credit and licence
+
+I am SirTanta and I make this on my own. It is not made or supported by the XI Forever team or by Square Enix. Please do not send problems with it to them.
+
+Free software under the GPL-3.0. Final Fantasy XI belongs to Square Enix. This is an unofficial fan project. The credits, file by file, are in [LICENSE-AND-CREDITS.md](LICENSE-AND-CREDITS.md).
+
+The source code of this release is in the file `TantaSuite-0.1.8-source.zip`, beside the download on the [release page of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases). It is under the GPL-3.0, like the release itself.
