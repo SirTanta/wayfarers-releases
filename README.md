@@ -132,4 +132,4 @@ I am SirTanta and I make this on my own. It is not made or supported by the XI F
 
 Free software under the GPL-3.0. Final Fantasy XI belongs to Square Enix. This is an unofficial fan project. The credits, file by file, are in [LICENSE-AND-CREDITS.md](LICENSE-AND-CREDITS.md).
 
-The source code of this release is in the file `TantaSuite-0.1.8-source.zip`, beside the download on the [release page of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases). It is under the GPL-3.0, like the release itself.
+The source code of this release is on the wiki page [Source code](https://github.com/SirTanta/tantasuite-releases/wiki/Source-code). It is under the GPL-3.0, like the release itself.
