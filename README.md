@@ -2,7 +2,7 @@
 
 **Meet the other adventurers of your world, and ask them along.**
 
-For XI Forever Offline **v0.5.0** and **v0.5.7** (TantaSuite 0.1.8 was tried there in the game only briefly).
+For XI Forever Offline **v0.5.0** and **v0.5.7**.
 
 **v0.5.7: do not update past it yet. v0.5.8 is not supported.**
 
@@ -10,7 +10,7 @@ A free, unofficial add-on of TantaSuite. Version 0.1.8, an alpha.
 
 > **This is an alpha and a preview.** An alliance with PNPCs has not been played in the game yet.
 >
-> **What ran where.** XI Forever v0.5.0: on a test server, with PNPCs and an alliance of 18, without the game's window. v0.5.7: the files were compared, the offline tests ran with them, and the server was started with TantaSuite in it. I have tried TantaSuite 0.1.8 in the game only briefly, on v0.5.7. I have only opened an earlier test build in my own game.
+> **What ran where.** XI Forever v0.5.0: on a test server, with PNPCs and an alliance of 18, without the game's window. v0.5.7: the files were compared, the offline tests ran with them, and the server was started with TantaSuite in it. I have only opened an earlier test build in my own game.
 
 ![The Party Finder with the nearest level first](docs/media/wayfarers-finder.gif)
 
@@ -119,13 +119,6 @@ Say that it is about Wayfarers, which version of TantaSuite you have, what you d
 7. Then play testing in the game.
 
 What this version has really passed is on the page [Verification](https://github.com/SirTanta/tantasuite-releases/wiki/Verification) of the TantaSuite wiki.
-
-## Part of TantaSuite
-
-Wayfarers is one add-on of TantaSuite, a box of add-ons for XI Forever Offline. You choose which ones you want.
-
-- [TantaSuite, all in one](https://github.com/SirTanta/tantasuite-releases)
-- [The TantaSuite wiki](https://github.com/SirTanta/tantasuite-releases/wiki)
 
 ## One person
 
