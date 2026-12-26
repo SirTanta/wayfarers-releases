@@ -61,6 +61,14 @@ I play XI Forever Offline myself and just wanted to do my own thing and have the
 
 New here? Start with [Your first time](https://github.com/SirTanta/wayfarers-releases/wiki/First-time). Every window and button is explained in the [wiki](https://github.com/SirTanta/wayfarers-releases/wiki).
 
+## Coming soon
+
+Planned, and not in this version yet. I promise no dates.
+
+- **Relationships:** PNPCs you travel with get to know you. Your standing with each one grows as you fight, level and get through trouble together.
+- **Bonds:** the Bonds page comes alive and shows who you have grown close to.
+- **A better look** for the windows.
+
 ## What you need
 
 - XI Forever Offline v0.5.0 or v0.5.7, the game and the server of the same version, on Windows. Do not update XI Forever past v0.5.7 yet: v0.5.8 is not supported, and the setup does not install on another version.
