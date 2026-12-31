@@ -2,15 +2,13 @@
 
 **Meet the other adventurers of your world, and ask them along.**
 
-For XI Forever Offline **v0.5.0** and **v0.5.7**.
+For XI Forever Offline **v0.5.10**. It also installs on v0.5.0 and v0.5.7. Please stay on v0.5.10 for now: on a later version Setup changes nothing and says so.
 
-**v0.5.7: do not update past it yet. v0.5.8 is not supported.**
+A free, unofficial add-on of TantaSuite. Version 0.2.0, a preview.
 
-A free, unofficial add-on of TantaSuite. Version 0.1.8, an alpha.
+> **This is a preview.**
 
-> **This is an alpha and a preview.** An alliance with PNPCs has not been played in the game yet.
->
-> **What ran where.** XI Forever v0.5.0: on a test server, with PNPCs and an alliance of 18, without the game's window. v0.5.7: the files were compared, the offline tests ran with them, and the server was started with TantaSuite in it. I have only opened an earlier test build in my own game.
+**What was tested.** I have played TantaSuite 0.2.0 and fought with it in my game. 2,042 automatic tests pass. On a test server with v0.5.10 (with the build just before this one, whose server files are the same): PNPCs who live their lives, level sync, and five PNPCs who are back after logging in again. Nothing of this version was tested on v0.5.0 or v0.5.7.
 
 ![The Party Finder with the nearest level first](docs/media/wayfarers-finder.gif)
 
@@ -19,6 +17,32 @@ A free, unofficial add-on of TantaSuite. Version 0.1.8, an alpha.
 ## What it is
 
 Your world has PNPCs: player-like characters with lives of their own, made by the XI Forever team. Wayfarers is one tab in the TantaSuite window that helps you find them, ask them along and give them orders. They can say no, and they tell you why. When you part, they go back to what they were doing.
+
+## In the game
+
+![The Party page when no PNPC is in the area.](docs/img/wayfarers-party.webp)
+
+*The Party page when no PNPC is in the area.*
+
+![The Party Finder, listing PNPCs by role, level and area.](docs/img/wayfarers-finder.webp)
+
+*The Party Finder, listing PNPCs by role, level and area.*
+
+![Forming Parties: the roles you want, and the parties in the world with what they still need.](docs/img/wayfarers-forming.webp)
+
+*Forming Parties: the roles you want, and the parties in the world with what they still need.*
+
+![The Alliance page: choose what you want them for before you fill it.](docs/img/wayfarers-alliance.webp)
+
+*The Alliance page: choose what you want them for before you fill it.*
+
+![Waymarks: eight marks, and how far from a mark they fight.](docs/img/wayfarers-waymarks.webp)
+
+*Waymarks: eight marks, and how far from a mark they fight.*
+
+![Some of the switches in Wayfarers Settings.](docs/img/wayfarers-settings.webp)
+
+*Some of the switches in Wayfarers Settings.*
 
 ## TantaSuite, all in one, and every add-on
 
@@ -51,11 +75,17 @@ I play XI Forever Offline myself and just wanted to do my own thing and have the
 
 - **Party:** who is in your party and near you, with orders: Follow, Stay, Attack, Stop attack.
 - **Party Finder:** PNPCs of the whole world by job, role, level, area or name, the nearest level first.
-- **Alliance:** ask a whole PNPC party in, or say what you want an alliance for, see who would be asked, and fill it up to 18.
+- **Alliance:** ask a whole PNPC party in, or say what you want an alliance for, see who would be asked, and fill it up to 18. This works only while XI Forever's own alliance switch is off, as it ships.
+- **Settings:** one page holds every switch. Every new switch is off until you press it.
+- **PNPCs live their lives:** where no player is, the server keeps them hunting, crafting, travelling and forming parties.
+- **Ask to join:** ask a PNPC in any area; it answers by tell and comes to you, or says no.
+- **Mute** a PNPC you do not want to see.
+- **Stop attack** holds, also while you fight on.
+- PNPCs replace the clothes they started in, with their own gil.
 - **Everywhere:** everybody who is online, their parties, and the parties that are forming.
 - **Forming Parties:** say which roles you need, and PNPCs who fit join you by themselves.
 - **Join a Party:** go to a PNPC party at its camp and ask to join it.
-- **Waymarks and Orders:** eight places for your PNPCs, 30 slots to keep them, and small windows for while you fight.
+- **Waymarks** and **Orders**: eight places for your PNPCs, 30 slots to keep them, and small windows for while you fight.
 - **Target rules:** what the PNPCs with you fight, what they leave alone, and who pulls. Off at first.
 - **The page of one PNPC:** how it fights, what it wears, its skills, and who you want to remember.
 
@@ -66,17 +96,17 @@ New here? Start with [Your first time](https://github.com/SirTanta/wayfarers-rel
 Planned, and not in this version yet. I promise no dates.
 
 - **Relationships:** PNPCs you travel with get to know you. Your standing with each one grows as you fight, level and get through trouble together.
-- **Bonds:** the Bonds page comes alive and shows who you have grown close to.
+- **Bonds:** a page that shows who you have grown close to.
 - **A better look** for the windows.
 
 ## What you need
 
-- XI Forever Offline v0.5.0 or v0.5.7, the game and the server of the same version, on Windows. Do not update XI Forever past v0.5.7 yet: v0.5.8 is not supported, and the setup does not install on another version.
-- [TantaSuite 0.1.8](https://github.com/SirTanta/tantasuite-releases/releases). Wayfarers is a tab in its window and does not run without it.
+- XI Forever Offline v0.5.10 (also installs on v0.5.0 and v0.5.7), the game and the server of the same version, on Windows. The setup does not install on a later version.
+- [TantaSuite 0.2.0](https://github.com/SirTanta/tantasuite-releases/releases). Wayfarers is a tab in its window and does not run without it.
 
 ## Install
 
-Download **TantaSuite-0.1.8.zip** from the [release page of TantaSuite](https://github.com/SirTanta/tantasuite-releases/releases). There is no separate file for Wayfarers here.
+Download TantaSuite from its [release page](https://github.com/SirTanta/tantasuite-releases/releases). There is no separate file for Wayfarers here.
 
 1. Close the game. Press **STOP** in the launcher and close the launcher.
 2. Unpack the whole TantaSuite ZIP. Inside your XI Forever Offline folder is easiest. Any other place works too.
@@ -99,7 +129,8 @@ If you have the separate, older Wayfarers, run its own Uninstall first and resta
 
 - After you unload Wayfarers, a part of it can keep running for about two minutes.
 - Most PNPCs join only within 10 levels of yours. XI Forever starts its PNPCs at level 1 and they level up as they play, so at a high level there may be nobody near you.
-- Beyond 12 PNPCs some may stand still: XI Forever has no place for more to follow you while its own alliance switch is off.
+- Beyond 12 PNPCs in an alliance, some may stand still.
+- The job filter of Wayfarers does not show Dancer, Scholar, Geomancer and Rune Fencer yet.
 - PNPCs cannot stay with you in Dynamis. XI Forever sends out everybody without an hourglass of the run.
 - Marks shown in the game world may stand in the wrong place. This was never checked in the game.
 - A PNPC that has just left another party can be refused by the game. The last line then says that one could not join.
@@ -126,7 +157,7 @@ Say that it is about Wayfarers, which version of TantaSuite you have, what you d
 6. An independent review.
 7. Then play testing in the game.
 
-What this version has really passed is on the page [Verification](https://github.com/SirTanta/tantasuite-releases/wiki/Verification) of the TantaSuite wiki.
+What this version has really passed is on the page [Known issues](https://github.com/SirTanta/tantasuite-releases/wiki/Known-issues).
 
 ## One person
 
